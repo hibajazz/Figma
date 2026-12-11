@@ -665,6 +665,7 @@ You can apply the theme on any DOM node, not just the `body`
 }
 ```
 ## OUTPUT:
+![alt text](image.png)
 
 
 ## RESULT:
