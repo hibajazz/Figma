@@ -665,7 +665,8 @@ You can apply the theme on any DOM node, not just the `body`
 }
 ```
 ## OUTPUT:
-![alt text](image.png)
+<img width="1038" height="692" alt="Screenshot 2026-12-11 194634" src="https://github.com/user-attachments/assets/c08621b2-7711-4391-9ed6-aabdbfce4168" />
+
 
 
 ## RESULT:
